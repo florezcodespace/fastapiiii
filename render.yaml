@@ -3,6 +3,6 @@ services:
     name: api-entregas-regresion
     runtime: python
     plan: free
-    buildCommand: python -m py_compile ejerciciosgraficas/api_entregas.py
-    startCommand: python ejerciciosgraficas/api_entregas.py
+    buildCommand: python -m py_compile api_entregas.py
+    startCommand: python api_entregas.py
     healthCheckPath: /datos
