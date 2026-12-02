@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: api-entregas-regresion
+    runtime: python
+    plan: free
+    buildCommand: python -m py_compile ejerciciosgraficas/api_entregas.py
+    startCommand: python ejerciciosgraficas/api_entregas.py
+    healthCheckPath: /datos
